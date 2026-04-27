@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import os
 from dataclasses import dataclass, field
-from typing import Optional
 
 from dotenv import load_dotenv
 
@@ -38,6 +37,12 @@ class UrbanWorldConfig:
     hunyuan3d_model_path: str = field(default_factory=lambda: _env("HUNYUAN3D_MODEL_PATH"))
     rmbg_model_path: str = field(default_factory=lambda: _env("RMBG_MODEL_PATH"))
     hf_home: str = field(default_factory=lambda: _env("HF_HOME"))
+
+    # --- Environment generation (roads / parcels / trees) ---
+    pb_map_path: str = field(default_factory=lambda: _env("PB_MAP_PATH"))
+    euluc_gpkg_path: str = field(default_factory=lambda: _env("EULUC_GPKG_PATH"))
+    road_texture_path: str = field(default_factory=lambda: _env("ROAD_TEXTURE_PATH"))
+    ndvi_default_path: str = field(default_factory=lambda: _env("NDVI_DEFAULT_PATH"))
 
     # --- Processing defaults ---
     max_workers: int = 16
