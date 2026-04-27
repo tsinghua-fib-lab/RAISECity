@@ -1093,11 +1093,189 @@ def replace_specific_building(obj_save_path, osm_info, building_replacements, ex
     )
     print("场景导出完成!")
 
+# =====================================================================
+# Environment-layer integration (roads / parcels / trees)
+# Called after replace_specific_building when --road_blend / --parcel_blend
+# / --tree_json flags are passed. Each helper is a no-op if its argument
+# is empty, so the original behaviour is preserved when env is omitted.
+# =====================================================================
+
+def _ensure_collection(name: str):
+    if name in bpy.data.collections:
+        return bpy.data.collections[name]
+    col = bpy.data.collections.new(name)
+    bpy.context.scene.collection.children.link(col)
+    return col
+
+
+def _append_collections_from_blend(blend_path: str, collection_names, target_collection_name: str):
+    """Append every object from the named source collections into a fresh
+    collection in the current scene. Uses bpy.data.libraries.load to pull
+    from a sibling .blend without opening it as the main file."""
+    if not blend_path or not os.path.exists(blend_path):
+        print(f"[env] skip append (missing): {blend_path!r}")
+        return 0
+
+    print(f"[env] appending from {blend_path}")
+    with bpy.data.libraries.load(blend_path, link=False) as (src, dst):
+        wanted = [c for c in collection_names if c in (src.collections or [])]
+        if wanted:
+            dst.collections = wanted
+        else:
+            # Fall back to importing every object directly.
+            dst.objects = list(src.objects or [])
+
+    target_col = _ensure_collection(target_collection_name)
+    appended = 0
+
+    if 'collections' in dir(dst):
+        # We loaded collections; link their objects into target_col.
+        for col in dst.collections or []:
+            if col is None:
+                continue
+            for obj in col.objects:
+                if obj.name not in target_col.objects:
+                    target_col.objects.link(obj)
+                appended += 1
+            # Best-effort: drop the source collection after re-linking objects.
+            try:
+                bpy.data.collections.remove(col)
+            except Exception:
+                pass
+
+    for obj in dst.objects or []:
+        if obj is None:
+            continue
+        if obj.name not in target_col.objects:
+            target_col.objects.link(obj)
+        appended += 1
+
+    print(f"[env] {target_collection_name}: appended {appended} object(s)")
+    return appended
+
+
+def _import_tree_template(tree_mesh_path: str):
+    """Import the user-provided tree base mesh and return the resulting
+    Blender object (the first MESH found). Returns None on failure."""
+    if not tree_mesh_path or not os.path.exists(tree_mesh_path):
+        return None
+
+    objects_before = set(bpy.data.objects)
+    ext = os.path.splitext(tree_mesh_path)[1].lower()
+    try:
+        if ext in (".glb", ".gltf"):
+            bpy.ops.import_scene.gltf(filepath=tree_mesh_path)
+        elif ext == ".fbx":
+            bpy.ops.import_scene.fbx(filepath=tree_mesh_path)
+        elif ext == ".obj":
+            bpy.ops.import_scene.obj(filepath=tree_mesh_path)
+        else:
+            print(f"[env] unsupported tree mesh ext {ext}; skip")
+            return None
+    except Exception as e:
+        print(f"[env] tree mesh import failed: {e}")
+        return None
+
+    new_objects = list(set(bpy.data.objects) - objects_before)
+    template = next((o for o in new_objects if o.type == "MESH"), None)
+    # Drop any non-mesh leftovers (cameras, lights, empties from gltf wrappers).
+    for obj in new_objects:
+        if obj is not template and obj.type != "MESH":
+            try:
+                bpy.data.objects.remove(obj, do_unlink=True)
+            except Exception:
+                pass
+    if template is None:
+        print("[env] tree mesh contained no MESH object; skip")
+    return template
+
+
+def _instance_trees(tree_json_path: str, tree_mesh_path: str):
+    """Place tree instances from `tree_json_path`. If `tree_mesh_path` is
+    given, every instance shares the template's mesh data (linked-mesh
+    instancing) — this keeps memory bounded for 100k+ trees. Otherwise we
+    drop Empty objects carrying position/scale/type as custom properties."""
+    if not tree_json_path or not os.path.exists(tree_json_path):
+        if tree_json_path:
+            print(f"[env] skip trees (missing JSON): {tree_json_path!r}")
+        return 0
+
+    with open(tree_json_path, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    trees = data.get("trees", []) if isinstance(data, dict) else data
+    if not trees:
+        print("[env] trees JSON contained no entries")
+        return 0
+
+    target_col = _ensure_collection("EnvTrees")
+
+    template = _import_tree_template(tree_mesh_path) if tree_mesh_path else None
+    if template is not None:
+        # Move the template into the EnvTrees collection so it's owned correctly.
+        for col in list(template.users_collection):
+            try:
+                col.objects.unlink(template)
+            except Exception:
+                pass
+        target_col.objects.link(template)
+        template_data = template.data
+        # Hide the template itself; only instances should be visible.
+        template.hide_set(True)
+
+    placed = 0
+    for tree in trees:
+        pos = tree.get("position", [0.0, 0.0, 0.0])
+        scale = float(tree.get("scale", 1.0))
+        tree_type = int(tree.get("tree_type", 0))
+        x, y, z = (pos + [0.0, 0.0, 0.0])[:3]
+
+        if template is not None:
+            obj = bpy.data.objects.new(f"Tree_{placed:06d}", template_data)
+        else:
+            obj = bpy.data.objects.new(f"Tree_{placed:06d}", None)
+        obj.location = (x, y, z)
+        obj.scale = (scale, scale, scale)
+        obj["tree_type"] = tree_type
+        obj["ndvi"] = float(tree.get("ndvi", 0.0))
+        target_col.objects.link(obj)
+        placed += 1
+
+    print(f"[env] EnvTrees: placed {placed} instance(s) (template={'yes' if template is not None else 'no'})")
+    return placed
+
+
+def _integrate_environment_layers(args):
+    """Read env flags off the parsed argparse Namespace and absorb each
+    non-empty input into the current scene. Returns True if at least one
+    layer was added, so the caller knows whether to (re-)export."""
+    added = 0
+    if args.road_blend:
+        added += _append_collections_from_blend(
+            args.road_blend, ["Roads", "Junctions"], "EnvRoads"
+        )
+    if args.parcel_blend:
+        added += _append_collections_from_blend(
+            args.parcel_blend, ["LandParcels"], "EnvParcels"
+        )
+    if args.tree_json:
+        added += _instance_trees(args.tree_json, args.tree_mesh)
+    return added > 0
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description="替换指定建筑")
     parser.add_argument("--obj_save_path", type=str, required=True, help="OSM对象保存路径")
     parser.add_argument("--output_path", type=str, default="", help="输出路径")
-    
+    # Environment-layer integration (all optional)
+    parser.add_argument("--road_blend", type=str, default="",
+                        help="可选：urbanworld env roads 输出的 .blend，按 Roads/Junctions 集合 append 进场景")
+    parser.add_argument("--parcel_blend", type=str, default="",
+                        help="可选：urbanworld env parcel-mesh 输出的 .blend，按 LandParcels 集合 append 进场景")
+    parser.add_argument("--tree_json", type=str, default="",
+                        help="可选：urbanworld env trees 输出的 JSON")
+    parser.add_argument("--tree_mesh", type=str, default="",
+                        help="可选：树木 base mesh（.glb/.fbx/.obj）；与 --tree_json 配合使用，缺省则只放占位 Empty")
+
     argv = sys.argv[sys.argv.index("--") + 1:]
     args = parser.parse_args(argv)
     
@@ -1191,6 +1369,25 @@ if __name__ == '__main__':
         building_replacements=building_replacements,
         export_path=output_path
     )
-    
+
+    # 环境层整合（道路 / 地块 / 树木）。若三个 flag 全为空则什么都不做。
+    env_added = _integrate_environment_layers(args)
+    if env_added:
+        os.makedirs(os.path.dirname(output_path) or ".", exist_ok=True)
+        env_blend_path = os.path.abspath(output_path.replace(".gltf", "_with_env.blend"))
+        print(f"[env] saving combined scene with environment to: {env_blend_path}")
+        bpy.ops.wm.save_as_mainfile(filepath=env_blend_path)
+
+        env_gltf_path = os.path.abspath(output_path)
+        print(f"[env] exporting GLTF: {env_gltf_path}")
+        try:
+            bpy.ops.export_scene.gltf(
+                filepath=env_gltf_path,
+                export_format="GLTF_SEPARATE",
+                export_materials="EXPORT",
+            )
+        except Exception as e:
+            print(f"[env] GLTF export failed: {e}")
+
     print("Save path:", output_path)
     print("建筑替换完成!")

@@ -47,8 +47,28 @@ mesh = [
 catalog = [
     "openpyxl>=3.0",
 ]
+env-road = [
+    "mosstool>=1.3.20",
+    "pycityproto>=2.0.7,<3.0.0",
+    "pyproj>=3.4",
+    "shapely>=2.0",
+    "protobuf>=4.0",
+]
+env-parcel = [
+    "geopandas>=0.12",
+    "shapely>=2.0",
+    "pyproj>=3.4",
+]
+env-tree = [
+    "rasterio>=1.3",
+    "pyproj>=3.4",
+    "opensimplex>=0.4",
+]
+env = [
+    "urbanworld[env-road,env-parcel,env-tree]",
+]
 all = [
-    "urbanworld[osm,streetview,vlm,detection,mesh,catalog]",
+    "urbanworld[osm,streetview,vlm,detection,mesh,catalog,env]",
 ]
 
 [project.scripts]
