@@ -223,3 +223,29 @@ Environment layer (parallel, opt-in via `urbanworld env`):
 ## License
 
 MIT
+
+## Citation
+
+This project builds upon two research papers:
+
+**Current version (v0.2) — RAISECity:**
+```bibtex
+@article{wang2025raisecity,
+  title={RAISECity: A Multimodal Agent Framework for Reality-Aligned 3D World Generation at City-Scale},
+  author={Wang, Shengyuan and Zheng, Zhiheng and Shang, Yu and He, Lixuan and Yu, Yangcheng and Hangyu, Fan and Feng, Jie and Liao, Qingmin and Li, Yong},
+  journal={arXiv preprint arXiv:2511.18005},
+  year={2025}
+}
+```
+
+**Original version (v0.1) — UrbanWorld:**
+```bibtex
+@article{shang2024urbanworld,
+  title={Urbanworld: An urban world model for 3d city generation},
+  author={Shang, Yu and Lin, Yuming and Zheng, Yu and Fan, Hangyu and Ding, Jingtao and Feng, Jie and Chen, Jiansheng and Tian, Li and Li, Yong},
+  journal={arXiv preprint arXiv:2407.11965},
+  year={2024}
+}
+```
+
+The v0.1 codebase is available in the `v0.1` branch and tagged as `v0.1`. The current `main` branch contains the v0.2 implementation with the environment layer (roads / land parcels / trees) and refactored pipeline architecture.
