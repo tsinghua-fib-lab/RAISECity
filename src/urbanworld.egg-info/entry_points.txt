@@ -1,0 +1,2 @@
+[console_scripts]
+urbanworld = urbanworld.cli:main

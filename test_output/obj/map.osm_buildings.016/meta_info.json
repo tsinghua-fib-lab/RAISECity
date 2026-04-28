@@ -1,0 +1,57 @@
+{
+    "id": "1478832599",
+    "name": "吕大龙楼",
+    "building_type": "yes",
+    "height": null,
+    "levels": null,
+    "calculated_height": 30.0,
+    "address": {
+        "city": "北京市海淀区",
+        "district": "海淀区",
+        "province": "北京市"
+    },
+    "coordinates": [
+        {
+            "lat": 40.0027654,
+            "lon": 116.3297465
+        },
+        {
+            "lat": 40.0027463,
+            "lon": 116.3290429
+        },
+        {
+            "lat": 40.0025128,
+            "lon": 116.3290537
+        },
+        {
+            "lat": 40.002532,
+            "lon": 116.3297573
+        },
+        {
+            "lat": 40.0027654,
+            "lon": 116.3297465
+        }
+    ],
+    "center_lat": 40.00266438,
+    "center_lon": 116.32946938,
+    "amenity": null,
+    "use": null,
+    "material": null,
+    "roof_material": null,
+    "roof_shape": null,
+    "color": null,
+    "construction_year": null,
+    "architect": null,
+    "operator": null,
+    "website": null,
+    "phone": null,
+    "opening_hours": null,
+    "wheelchair": null,
+    "shop_type": null,
+    "office_type": null,
+    "religion": null,
+    "denomination": null,
+    "capacity": null,
+    "bin_number": null,
+    "description": null
+}

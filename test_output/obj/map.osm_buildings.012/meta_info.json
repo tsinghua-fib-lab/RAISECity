@@ -1,0 +1,53 @@
+{
+    "id": "1379298796",
+    "name": null,
+    "building_type": "bungalow",
+    "height": null,
+    "levels": null,
+    "calculated_height": 30.0,
+    "address": {},
+    "coordinates": [
+        {
+            "lat": 40.0037656,
+            "lon": 116.3289261
+        },
+        {
+            "lat": 40.0037667,
+            "lon": 116.3290169
+        },
+        {
+            "lat": 40.0037169,
+            "lon": 116.329018
+        },
+        {
+            "lat": 40.0037158,
+            "lon": 116.3289272
+        },
+        {
+            "lat": 40.0037656,
+            "lon": 116.3289261
+        }
+    ],
+    "center_lat": 40.00374612,
+    "center_lon": 116.32896286,
+    "amenity": null,
+    "use": null,
+    "material": null,
+    "roof_material": null,
+    "roof_shape": null,
+    "color": null,
+    "construction_year": null,
+    "architect": null,
+    "operator": null,
+    "website": null,
+    "phone": null,
+    "opening_hours": null,
+    "wheelchair": null,
+    "shop_type": null,
+    "office_type": null,
+    "religion": null,
+    "denomination": null,
+    "capacity": null,
+    "bin_number": null,
+    "description": null
+}

@@ -1,0 +1,85 @@
+{
+    "id": "1478832601",
+    "name": "自强科技楼5号楼",
+    "building_type": "university",
+    "height": null,
+    "levels": null,
+    "calculated_height": 30.0,
+    "address": {},
+    "coordinates": [
+        {
+            "lat": 40.0031925,
+            "lon": 116.3289615
+        },
+        {
+            "lat": 40.0027975,
+            "lon": 116.3289782
+        },
+        {
+            "lat": 40.002801,
+            "lon": 116.3291172
+        },
+        {
+            "lat": 40.0028508,
+            "lon": 116.3291151
+        },
+        {
+            "lat": 40.00286,
+            "lon": 116.3294823
+        },
+        {
+            "lat": 40.0027985,
+            "lon": 116.3294849
+        },
+        {
+            "lat": 40.0028026,
+            "lon": 116.3296506
+        },
+        {
+            "lat": 40.0032157,
+            "lon": 116.329633
+        },
+        {
+            "lat": 40.0032113,
+            "lon": 116.3294582
+        },
+        {
+            "lat": 40.0031364,
+            "lon": 116.3294614
+        },
+        {
+            "lat": 40.0031274,
+            "lon": 116.3290992
+        },
+        {
+            "lat": 40.0031959,
+            "lon": 116.3290963
+        },
+        {
+            "lat": 40.0031925,
+            "lon": 116.3289615
+        }
+    ],
+    "center_lat": 40.0030140076923,
+    "center_lon": 116.32926918461538,
+    "amenity": null,
+    "use": null,
+    "material": null,
+    "roof_material": null,
+    "roof_shape": null,
+    "color": null,
+    "construction_year": null,
+    "architect": null,
+    "operator": null,
+    "website": null,
+    "phone": null,
+    "opening_hours": null,
+    "wheelchair": null,
+    "shop_type": null,
+    "office_type": null,
+    "religion": null,
+    "denomination": null,
+    "capacity": null,
+    "bin_number": null,
+    "description": null
+}

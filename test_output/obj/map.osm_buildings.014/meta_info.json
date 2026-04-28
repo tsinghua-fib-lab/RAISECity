@@ -1,0 +1,85 @@
+{
+    "id": "1472764075",
+    "name": null,
+    "building_type": "yes",
+    "height": null,
+    "levels": null,
+    "calculated_height": 30.0,
+    "address": {},
+    "coordinates": [
+        {
+            "lat": 40.0031799,
+            "lon": 116.3286688
+        },
+        {
+            "lat": 40.0030809,
+            "lon": 116.3286735
+        },
+        {
+            "lat": 40.0030831,
+            "lon": 116.3287528
+        },
+        {
+            "lat": 40.0028715,
+            "lon": 116.3287629
+        },
+        {
+            "lat": 40.002869,
+            "lon": 116.3286721
+        },
+        {
+            "lat": 40.0027746,
+            "lon": 116.3286766
+        },
+        {
+            "lat": 40.0027797,
+            "lon": 116.3288591
+        },
+        {
+            "lat": 40.0028486,
+            "lon": 116.3288558
+        },
+        {
+            "lat": 40.0028506,
+            "lon": 116.328928
+        },
+        {
+            "lat": 40.0030714,
+            "lon": 116.3289174
+        },
+        {
+            "lat": 40.0030692,
+            "lon": 116.3288404
+        },
+        {
+            "lat": 40.0031846,
+            "lon": 116.3288348
+        },
+        {
+            "lat": 40.0031799,
+            "lon": 116.3286688
+        }
+    ],
+    "center_lat": 40.00298792307693,
+    "center_lon": 116.32877776923078,
+    "amenity": null,
+    "use": null,
+    "material": null,
+    "roof_material": null,
+    "roof_shape": null,
+    "color": null,
+    "construction_year": null,
+    "architect": null,
+    "operator": null,
+    "website": null,
+    "phone": null,
+    "opening_hours": null,
+    "wheelchair": null,
+    "shop_type": null,
+    "office_type": null,
+    "religion": null,
+    "denomination": null,
+    "capacity": null,
+    "bin_number": null,
+    "description": null
+}

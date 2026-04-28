@@ -1,0 +1,61 @@
+{
+    "id": "1478832600",
+    "name": "自强科技楼3号楼",
+    "building_type": "yes",
+    "height": null,
+    "levels": null,
+    "calculated_height": 30.0,
+    "address": {
+        "city": "北京市海淀区",
+        "district": "海淀区",
+        "province": "北京市"
+    },
+    "coordinates": [
+        {
+            "lat": 40.0034942,
+            "lon": 116.3296884
+        },
+        {
+            "lat": 40.0034799,
+            "lon": 116.3290227
+        },
+        {
+            "lat": 40.0033084,
+            "lon": 116.329028
+        },
+        {
+            "lat": 40.0032425,
+            "lon": 116.3290301
+        },
+        {
+            "lat": 40.0032555,
+            "lon": 116.3296972
+        },
+        {
+            "lat": 40.0034942,
+            "lon": 116.3296884
+        }
+    ],
+    "center_lat": 40.00337911666667,
+    "center_lon": 116.32935913333334,
+    "amenity": null,
+    "use": null,
+    "material": null,
+    "roof_material": null,
+    "roof_shape": null,
+    "color": null,
+    "construction_year": null,
+    "architect": null,
+    "operator": null,
+    "website": null,
+    "phone": null,
+    "opening_hours": null,
+    "wheelchair": null,
+    "shop_type": null,
+    "office_type": null,
+    "religion": null,
+    "denomination": null,
+    "capacity": null,
+    "bin_number": null,
+    "description": null
+}

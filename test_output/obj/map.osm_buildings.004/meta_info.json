@@ -1,0 +1,53 @@
+{
+    "id": "1060943344",
+    "name": null,
+    "building_type": "university",
+    "height": null,
+    "levels": null,
+    "calculated_height": 30.0,
+    "address": {},
+    "coordinates": [
+        {
+            "lat": 40.0027146,
+            "lon": 116.3298552
+        },
+        {
+            "lat": 40.0024315,
+            "lon": 116.3298673
+        },
+        {
+            "lat": 40.0024459,
+            "lon": 116.3304379
+        },
+        {
+            "lat": 40.0027289,
+            "lon": 116.3304258
+        },
+        {
+            "lat": 40.0027146,
+            "lon": 116.3298552
+        }
+    ],
+    "center_lat": 40.00260709999999,
+    "center_lon": 116.33008828,
+    "amenity": null,
+    "use": null,
+    "material": null,
+    "roof_material": null,
+    "roof_shape": null,
+    "color": null,
+    "construction_year": null,
+    "architect": null,
+    "operator": null,
+    "website": null,
+    "phone": null,
+    "opening_hours": null,
+    "wheelchair": null,
+    "shop_type": null,
+    "office_type": null,
+    "religion": null,
+    "denomination": null,
+    "capacity": null,
+    "bin_number": null,
+    "description": null
+}

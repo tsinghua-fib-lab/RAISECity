@@ -1,0 +1,89 @@
+{
+    "id": "155287911",
+    "name": "电子工程馆",
+    "building_type": "university",
+    "height": null,
+    "levels": null,
+    "calculated_height": 30.0,
+    "address": {},
+    "coordinates": [
+        {
+            "lat": 40.0039733,
+            "lon": 116.3302274
+        },
+        {
+            "lat": 40.0039178,
+            "lon": 116.3301452
+        },
+        {
+            "lat": 40.0038919,
+            "lon": 116.3300151
+        },
+        {
+            "lat": 40.0038681,
+            "lon": 116.3294631
+        },
+        {
+            "lat": 40.00404,
+            "lon": 116.3294556
+        },
+        {
+            "lat": 40.0040513,
+            "lon": 116.3298876
+        },
+        {
+            "lat": 40.0041181,
+            "lon": 116.3299035
+        },
+        {
+            "lat": 40.0041757,
+            "lon": 116.3299623
+        },
+        {
+            "lat": 40.0041993,
+            "lon": 116.3300378
+        },
+        {
+            "lat": 40.0045198,
+            "lon": 116.3300217
+        },
+        {
+            "lat": 40.0045267,
+            "lon": 116.3302427
+        },
+        {
+            "lat": 40.0042001,
+            "lon": 116.3302587
+        },
+        {
+            "lat": 40.0040624,
+            "lon": 116.3302611
+        },
+        {
+            "lat": 40.0039733,
+            "lon": 116.3302274
+        }
+    ],
+    "center_lat": 40.00410841428571,
+    "center_lon": 116.3300078,
+    "amenity": null,
+    "use": null,
+    "material": null,
+    "roof_material": null,
+    "roof_shape": null,
+    "color": null,
+    "construction_year": null,
+    "architect": null,
+    "operator": null,
+    "website": null,
+    "phone": null,
+    "opening_hours": null,
+    "wheelchair": null,
+    "shop_type": null,
+    "office_type": null,
+    "religion": null,
+    "denomination": null,
+    "capacity": null,
+    "bin_number": null,
+    "description": null
+}

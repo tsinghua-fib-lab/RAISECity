@@ -1,0 +1,851 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.3302274,
+              40.0039733
+            ],
+            [
+              116.3301452,
+              40.0039178
+            ],
+            [
+              116.3300151,
+              40.0038919
+            ],
+            [
+              116.3294631,
+              40.0038681
+            ],
+            [
+              116.3294556,
+              40.00404
+            ],
+            [
+              116.3298876,
+              40.0040513
+            ],
+            [
+              116.3299035,
+              40.0041181
+            ],
+            [
+              116.3299623,
+              40.0041757
+            ],
+            [
+              116.3300378,
+              40.0041993
+            ],
+            [
+              116.3300217,
+              40.0045198
+            ],
+            [
+              116.3302427,
+              40.0045267
+            ],
+            [
+              116.3302587,
+              40.0042001
+            ],
+            [
+              116.3302611,
+              40.0040624
+            ],
+            [
+              116.3302274,
+              40.0039733
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_name": "buildings.001",
+        "osm_id": "155287911",
+        "name": "电子工程馆",
+        "building_type": "university",
+        "center_lat": 40.00410841428571,
+        "center_lon": 116.3300078,
+        "calculated_height": 30.0,
+        "height": null,
+        "levels": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.328269,
+              40.0044146
+            ],
+            [
+              116.3285587,
+              40.0044248
+            ],
+            [
+              116.3286014,
+              40.003718
+            ],
+            [
+              116.3283117,
+              40.0037078
+            ],
+            [
+              116.328269,
+              40.0044146
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_name": "buildings.002",
+        "osm_id": "451335317",
+        "name": "大五金库",
+        "building_type": "university",
+        "center_lat": 40.00413596,
+        "center_lon": 116.32840196,
+        "calculated_height": 30.0,
+        "height": null,
+        "levels": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.3298979,
+              40.0036189
+            ],
+            [
+              116.3302889,
+              40.0036271
+            ],
+            [
+              116.330319,
+              40.0027878
+            ],
+            [
+              116.329928,
+              40.0027796
+            ],
+            [
+              116.3298979,
+              40.0036189
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_name": "buildings.003",
+        "osm_id": "757477174",
+        "name": "修缮校园管理中心（供热中心）",
+        "building_type": "university",
+        "center_lat": 40.00328646,
+        "center_lon": 116.33006634,
+        "calculated_height": 30.0,
+        "height": null,
+        "levels": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.3298552,
+              40.0027146
+            ],
+            [
+              116.3298673,
+              40.0024315
+            ],
+            [
+              116.3304379,
+              40.0024459
+            ],
+            [
+              116.3304258,
+              40.0027289
+            ],
+            [
+              116.3298552,
+              40.0027146
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_name": "buildings.004",
+        "osm_id": "1060943344",
+        "name": null,
+        "building_type": "university",
+        "center_lat": 40.00260709999999,
+        "center_lon": 116.33008828,
+        "calculated_height": 30.0,
+        "height": null,
+        "levels": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.3290461,
+              40.0026481
+            ],
+            [
+              116.3283003,
+              40.002626
+            ],
+            [
+              116.3283119,
+              40.0023951
+            ],
+            [
+              116.3290577,
+              40.002417
+            ],
+            [
+              116.3290537,
+              40.0025128
+            ],
+            [
+              116.3290461,
+              40.0026481
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_name": "buildings.005",
+        "osm_id": "1211983171",
+        "name": "百川楼",
+        "building_type": "yes",
+        "center_lat": 40.002541183333335,
+        "center_lon": 116.32880263333334,
+        "calculated_height": 30.0,
+        "height": null,
+        "levels": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.3290437,
+              40.0038386
+            ],
+            [
+              116.3291688,
+              40.0038455
+            ],
+            [
+              116.3291808,
+              40.0037171
+            ],
+            [
+              116.3290558,
+              40.0037103
+            ],
+            [
+              116.3290437,
+              40.0038386
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_name": "buildings.006",
+        "osm_id": "1379298789",
+        "name": null,
+        "building_type": "bungalow",
+        "center_lat": 40.003790020000004,
+        "center_lon": 116.32909856,
+        "calculated_height": 30.0,
+        "height": null,
+        "levels": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.3290133,
+              40.0039791
+            ],
+            [
+              116.3290163,
+              40.0039071
+            ],
+            [
+              116.3292541,
+              40.0039129
+            ],
+            [
+              116.3292511,
+              40.0039848
+            ],
+            [
+              116.3290133,
+              40.0039791
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_name": "buildings.007",
+        "osm_id": "1379298790",
+        "name": null,
+        "building_type": "bungalow",
+        "center_lat": 40.003952600000005,
+        "center_lon": 116.32910962000001,
+        "calculated_height": 30.0,
+        "height": null,
+        "levels": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.3290267,
+              40.0044296
+            ],
+            [
+              116.3290352,
+              40.0042889
+            ],
+            [
+              116.3292404,
+              40.0042962
+            ],
+            [
+              116.3292319,
+              40.0044369
+            ],
+            [
+              116.3290267,
+              40.0044296
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_name": "buildings.008",
+        "osm_id": "1379298791",
+        "name": null,
+        "building_type": "bungalow",
+        "center_lat": 40.004376240000006,
+        "center_lon": 116.32911218,
+        "calculated_height": 30.0,
+        "height": null,
+        "levels": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.3288413,
+              40.0040467
+            ],
+            [
+              116.3289164,
+              40.0040477
+            ],
+            [
+              116.3289221,
+              40.0038021
+            ],
+            [
+              116.328847,
+              40.0038011
+            ],
+            [
+              116.3288413,
+              40.0040467
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_name": "buildings.009",
+        "osm_id": "1379298792",
+        "name": null,
+        "building_type": "bungalow",
+        "center_lat": 40.00394886,
+        "center_lon": 116.32887362,
+        "calculated_height": 30.0,
+        "height": null,
+        "levels": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.3290138,
+              40.0041887
+            ],
+            [
+              116.3290168,
+              40.0041167
+            ],
+            [
+              116.3292546,
+              40.0041225
+            ],
+            [
+              116.3292516,
+              40.0041944
+            ],
+            [
+              116.3290138,
+              40.0041887
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_name": "buildings.010",
+        "osm_id": "1379298793",
+        "name": null,
+        "building_type": "bungalow",
+        "center_lat": 40.004162199999996,
+        "center_lon": 116.32911012000002,
+        "calculated_height": 30.0,
+        "height": null,
+        "levels": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.3288162,
+              40.0044243
+            ],
+            [
+              116.328924,
+              40.0044274
+            ],
+            [
+              116.328939,
+              40.0041276
+            ],
+            [
+              116.3288311,
+              40.0041245
+            ],
+            [
+              116.3288162,
+              40.0044243
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_name": "buildings.011",
+        "osm_id": "1379298794",
+        "name": null,
+        "building_type": "bungalow",
+        "center_lat": 40.00430561999999,
+        "center_lon": 116.3288653,
+        "calculated_height": 30.0,
+        "height": null,
+        "levels": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.3289261,
+              40.0037656
+            ],
+            [
+              116.3290169,
+              40.0037667
+            ],
+            [
+              116.329018,
+              40.0037169
+            ],
+            [
+              116.3289272,
+              40.0037158
+            ],
+            [
+              116.3289261,
+              40.0037656
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_name": "buildings.012",
+        "osm_id": "1379298796",
+        "name": null,
+        "building_type": "bungalow",
+        "center_lat": 40.00374612,
+        "center_lon": 116.32896286,
+        "calculated_height": 30.0,
+        "height": null,
+        "levels": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.3286246,
+              40.0043043
+            ],
+            [
+              116.328698,
+              40.004307
+            ],
+            [
+              116.3287059,
+              40.0041827
+            ],
+            [
+              116.3286326,
+              40.00418
+            ],
+            [
+              116.3286246,
+              40.0043043
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_name": "buildings.013",
+        "osm_id": "1379298797",
+        "name": null,
+        "building_type": "bungalow",
+        "center_lat": 40.00425566,
+        "center_lon": 116.32865713999999,
+        "calculated_height": 30.0,
+        "height": null,
+        "levels": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.3286688,
+              40.0031799
+            ],
+            [
+              116.3286735,
+              40.0030809
+            ],
+            [
+              116.3287528,
+              40.0030831
+            ],
+            [
+              116.3287629,
+              40.0028715
+            ],
+            [
+              116.3286721,
+              40.002869
+            ],
+            [
+              116.3286766,
+              40.0027746
+            ],
+            [
+              116.3288591,
+              40.0027797
+            ],
+            [
+              116.3288558,
+              40.0028486
+            ],
+            [
+              116.328928,
+              40.0028506
+            ],
+            [
+              116.3289174,
+              40.0030714
+            ],
+            [
+              116.3288404,
+              40.0030692
+            ],
+            [
+              116.3288348,
+              40.0031846
+            ],
+            [
+              116.3286688,
+              40.0031799
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_name": "buildings.014",
+        "osm_id": "1472764075",
+        "name": null,
+        "building_type": "yes",
+        "center_lat": 40.00298792307693,
+        "center_lon": 116.32877776923078,
+        "calculated_height": 30.0,
+        "height": null,
+        "levels": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.3290201,
+              40.0035453
+            ],
+            [
+              116.3282797,
+              40.0035229
+            ],
+            [
+              116.3282913,
+              40.003292
+            ],
+            [
+              116.329028,
+              40.0033084
+            ],
+            [
+              116.3290201,
+              40.0035453
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_name": "buildings.015",
+        "osm_id": "1478832598",
+        "name": "自强科技楼2号楼",
+        "building_type": "yes",
+        "center_lat": 40.00344278,
+        "center_lon": 116.32872783999998,
+        "calculated_height": 30.0,
+        "height": null,
+        "levels": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.3297465,
+              40.0027654
+            ],
+            [
+              116.3290429,
+              40.0027463
+            ],
+            [
+              116.3290537,
+              40.0025128
+            ],
+            [
+              116.3297573,
+              40.002532
+            ],
+            [
+              116.3297465,
+              40.0027654
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_name": "buildings.016",
+        "osm_id": "1478832599",
+        "name": "吕大龙楼",
+        "building_type": "yes",
+        "center_lat": 40.00266438,
+        "center_lon": 116.32946938,
+        "calculated_height": 30.0,
+        "height": null,
+        "levels": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.3296884,
+              40.0034942
+            ],
+            [
+              116.3290227,
+              40.0034799
+            ],
+            [
+              116.329028,
+              40.0033084
+            ],
+            [
+              116.3290301,
+              40.0032425
+            ],
+            [
+              116.3296972,
+              40.0032555
+            ],
+            [
+              116.3296884,
+              40.0034942
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_name": "buildings.017",
+        "osm_id": "1478832600",
+        "name": "自强科技楼3号楼",
+        "building_type": "yes",
+        "center_lat": 40.00337911666667,
+        "center_lon": 116.32935913333334,
+        "calculated_height": 30.0,
+        "height": null,
+        "levels": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.3289615,
+              40.0031925
+            ],
+            [
+              116.3289782,
+              40.0027975
+            ],
+            [
+              116.3291172,
+              40.002801
+            ],
+            [
+              116.3291151,
+              40.0028508
+            ],
+            [
+              116.3294823,
+              40.00286
+            ],
+            [
+              116.3294849,
+              40.0027985
+            ],
+            [
+              116.3296506,
+              40.0028026
+            ],
+            [
+              116.329633,
+              40.0032157
+            ],
+            [
+              116.3294582,
+              40.0032113
+            ],
+            [
+              116.3294614,
+              40.0031364
+            ],
+            [
+              116.3290992,
+              40.0031274
+            ],
+            [
+              116.3290963,
+              40.0031959
+            ],
+            [
+              116.3289615,
+              40.0031925
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "building_name": "buildings.018",
+        "osm_id": "1478832601",
+        "name": "自强科技楼5号楼",
+        "building_type": "university",
+        "center_lat": 40.0030140076923,
+        "center_lon": 116.32926918461538,
+        "calculated_height": 30.0,
+        "height": null,
+        "levels": null
+      }
+    }
+  ]
+}
