@@ -228,10 +228,10 @@ MIT
 
 This project builds upon two research papers:
 
-**Current version (v0.2) — RAISECity:**
+**Current version (v0.2) — UrbanWorld2.0(RAISECity):**
 ```bibtex
 @article{wang2025raisecity,
-  title={RAISECity: A Multimodal Agent Framework for Reality-Aligned 3D World Generation at City-Scale},
+  title={UrbanWorld2.0: A Multimodal Agent Framework for Reality-Aligned 3D World Generation at City-Scale},
   author={Wang, Shengyuan and Zheng, Zhiheng and Shang, Yu and He, Lixuan and Yu, Yangcheng and Hangyu, Fan and Feng, Jie and Liao, Qingmin and Li, Yong},
   journal={arXiv preprint arXiv:2511.18005},
   year={2025}
