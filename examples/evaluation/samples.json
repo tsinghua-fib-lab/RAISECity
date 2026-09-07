@@ -1,0 +1,6 @@
+{
+  "samples": [
+    {"id": "building_001_view_01", "method": "method_a", "image": "images/a.png", "reference": "references/001.png", "render": "renders/a.png", "mesh": "meshes/a.glb"},
+    {"id": "building_001_view_01", "method": "method_b", "image": "images/b.png", "reference": "references/001.png", "render": "renders/b.png", "mesh": "meshes/b.glb"}
+  ]
+}

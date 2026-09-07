@@ -1,0 +1,6 @@
+{
+  "samples": [
+    {"id": "building_001", "method": "method_a", "image": "images/a.png",
+     "reference": "priors/001.png", "references": ["streetviews/001_front.png", "streetviews/001_side.png"]}
+  ]
+}

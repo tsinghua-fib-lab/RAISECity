@@ -1,0 +1,6 @@
+{
+  "pairs": [
+    {"id": "pair_001", "left": {"method": "method_a", "image": "images/a.png"},
+     "right": {"method": "method_b", "image": "images/b.png"}}
+  ]
+}

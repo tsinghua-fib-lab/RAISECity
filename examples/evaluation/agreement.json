@@ -1,0 +1,6 @@
+{
+  "experiments": [
+    {"name": "human", "results": "results/human/details.json"},
+    {"name": "vlm", "results": "results/vlm_same_pairs/details.json"}
+  ]
+}

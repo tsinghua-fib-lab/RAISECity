@@ -1,0 +1,8 @@
+{
+  "baseline": "full",
+  "dimensions": ["structure_sanity", "texture_alignment", "structure_alignment"],
+  "experiments": [
+    {"name": "full", "results": "results/full/details.json", "method": "method_a"},
+    {"name": "variant", "results": "results/variant/details.json", "method": "method_a"}
+  ]
+}

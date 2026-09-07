@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import click
 
+from urbanworld.evaluation.cli import evaluation
+
 
 @click.group()
 @click.version_option(package_name="urbanworld")
@@ -395,6 +397,9 @@ def env_install_blender_deps(blender):
     """Install road/parcel/tree deps into Blender's bundled Python."""
     from urbanworld.environment.install_deps import run
     run(blender_path=blender)
+
+
+main.add_command(evaluation)
 
 
 if __name__ == "__main__":

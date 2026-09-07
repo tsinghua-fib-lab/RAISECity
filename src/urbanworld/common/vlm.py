@@ -148,6 +148,36 @@ class VLMClient:
     # Internal
     # ------------------------------------------------------------------
 
+    def infer_text(self, prompt: str, *, images: list[str], temperature: float = 0.0) -> str:
+        """Strict image-grounded text inference for evaluation.
+
+        Preserve original image bytes and reject missing inputs instead of silently
+        evaluating a partial pair or a text-only prompt. Existing generation APIs
+        retain their behavior.
+        """
+        from pathlib import Path
+        from urbanworld.common.image import encode_image_raw_base64, get_image_mime_type
+
+        if not images:
+            raise ValueError("Evaluation requires at least one image")
+        content = [{"type": "text", "text": prompt}]
+        for path in images:
+            if not Path(path).is_file():
+                raise ValueError(f"Evaluation image not found: {path}")
+            encoded = encode_image_raw_base64(path)
+            if not encoded:
+                raise ValueError(f"Cannot encode evaluation image: {path}")
+            content.append({"type": "image_url", "image_url": {
+                "url": f"data:{get_image_mime_type(path)};base64,{encoded}"}})
+        raw = self._request_raw({"model": self.model, "temperature": temperature,
+                                 "messages": [{"role": "user", "content": content}]})
+        if not raw or not raw.get("choices"):
+            raise ValueError("VLM request failed or returned no choices")
+        text = raw["choices"][0].get("message", {}).get("content")
+        if not isinstance(text, str) or not text.strip():
+            raise ValueError("VLM returned empty or non-text content")
+        return text
+
     def _request(self, payload: dict) -> dict:
         """POST with retry, parse JSON content string from response."""
         raw = self._request_raw(payload)

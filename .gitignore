@@ -13,3 +13,7 @@ venv/
 .mypy_cache/
 .pytest_cache/
 test_output/
+evaluation_output/
+/results/
+/human_eval/
+/annotations/

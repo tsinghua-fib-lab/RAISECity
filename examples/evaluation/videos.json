@@ -1,0 +1,6 @@
+{
+  "samples": [
+    {"id": "scene_001", "method": "method_a", "video": "videos/a.mp4"},
+    {"id": "scene_001", "method": "method_b", "video": "videos/b.mp4"}
+  ]
+}

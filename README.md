@@ -249,3 +249,19 @@ This project builds upon two research papers:
 ```
 
 The v0.1 codebase is available in the `v0.1` branch and tagged as `v0.1`. The current `main` branch contains the v0.2 implementation with the environment layer (roads / land parcels / trees) and refactored pipeline architecture.
+
+## Evaluation
+
+`urbanworld eval` evaluates scene layout, street-level appearance and video
+consistency, building image/texture quality, and Uni3D shape coherence. It also
+supports VLM judging, blinded human annotation and paired experiment analysis.
+Provide your own images, videos, meshes and references through JSON manifests;
+evaluation datasets and model weights are not included.
+
+```bash
+uv run urbanworld eval --help
+uv run urbanworld eval building image --help
+```
+
+See [Evaluation guide](docs/evaluation.md) for optional dependencies, commands,
+input templates, metric definitions and validation limitations.
